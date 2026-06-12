@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-12T18:50:00Z",
+  "_captured_run_id": "r_019ebd2d276b79d18ad57ebf88d89adb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote WORK.all (15 rows, 5 columns).",
+    "NOTE: Wrote WORK.DATA2008 (5 rows, 5 columns).",
+    "NOTE: Wrote WORK.DATA2009 (5 rows, 5 columns).",
+    "NOTE: Wrote WORK.DATA2010 (5 rows, 5 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

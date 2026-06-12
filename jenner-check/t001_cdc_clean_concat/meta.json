@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_cdc_clean_concat",
+  "source_file": "CDC_Wonder_SASOUT.sas",
+  "source_blob_sha": "e28982bf20c9ea7a27b2d6b23d21e5da17e33a27",
+  "source_commit": "e28982bf20c9ea7a27b2d6b23d21e5da17e33a27",
+  "tier": "real_data",
+  "notes": "Core clean-and-concat logic from CDC_Wonder_SASOUT.sas; external LIBNAME CDC and hardcoded TAB file paths replaced with inline DATALINES mock data for 3 years (2008-2010, 5 rows each); PROC MEANS + PROC PRINT added to demonstrate the concatenated result."
+}
